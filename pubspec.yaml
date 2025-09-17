@@ -1,0 +1,37 @@
+name: venturepath
+description: "Navigasikan dunia nyata dengan presisi menggunakan aplikasi penunjuk jalan inovatif ini, yang dilengkapi peta interaktif, nama lokasi akurat, dan fitur pelengkapan otomatis untuk pengalaman eksplorasi yang mulus."
+publish_to: "none"
+version: 1.0.0
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  uuid: ^4.0.0
+  flutter_otp_text_field: ^1.0.0
+  shared_preferences: ^2.3.2
+  supabase_flutter: '>=1.10.0'
+  maps_toolkit: ^3.0.0
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.1.0
+  flutter_map: ^8.0.0
+  latlong2: ^0.9.1
+  http: ^1.0.0
+  geolocator: ^13.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icons/dreamflow_icon.jpg
+  remove_alpha_ios: true
